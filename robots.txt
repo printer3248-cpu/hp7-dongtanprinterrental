@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://dongtanprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:df5983bd26cde4739bd2eb0888941ddee2a9534cf52db56fbf2379b8befcd84b:ubzIveTGtsxhBV8rQHuYmA==
